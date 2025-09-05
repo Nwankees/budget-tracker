@@ -1,0 +1,177 @@
+.rectangles {
+    -fx-background-radius: 15;
+}
+
+.PanelButtons {
+    -fx-background-color: #313033;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+}
+
+.NavBars {
+    -fx-background-color: #313033;
+}
+
+.NavBarImages {
+    -fx-fit-to-height: 16;
+    -fx-fit-to-width: 52;
+}
+
+/* Overall TableView container */
+.transactions-table {
+    -fx-fixed-cell-size: 40px;
+    -fx-background-color: #38373b;
+    -fx-background-radius: 20;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* The background for the entire header area */
+.transactions-table .column-header-background {
+    -fx-background-color: #2f2f33;
+    -fx-background-radius: 20 20 0 0;
+    -fx-padding: 0;
+}
+
+/* Individual header cells */
+.transactions-table .column-header {
+    -fx-background-color: transparent;
+    -fx-font-weight: bold;
+    -fx-border-width: 0;
+}
+
+/* Table cells */
+.transactions-table .table-cell {
+    -fx-border-width: 0;
+    -fx-alignment: center;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 0 8px;
+}
+
+/* Alternating row colors */
+.transactions-table .table-row-cell:even {
+    -fx-background-color: #2f2f33;
+}
+.transactions-table .table-row-cell:odd {
+    -fx-background-color: #38373b;
+}
+
+/* Hover & selection */
+.transactions-table .table-row-cell:hover {
+    -fx-background-color: #505057;
+}
+.transactions-table .table-row-cell:selected {
+    -fx-background-color: #61626a;
+}
+
+/* Scroll bar cleanup */
+.transactions-table .scroll-bar,
+.transactions-table .scroll-bar:vertical,
+.transactions-table .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+/* Targets the text inside the header */
+.transactions-table .column-header .label {
+    -fx-text-fill: white;
+}
+
+/* Overall TableView for categories container */
+.categories-table {
+    -fx-fixed-cell-size: 40px;
+    -fx-background-color: #38373b;
+    -fx-background-radius: 20;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* The background for the entire header area */
+.categories-table .column-header-background {
+    -fx-background-color: #2f2f33;
+    -fx-background-radius: 20 20 0 0;
+    -fx-padding: 0;
+}
+
+/* Individual header cells */
+.categories-table .column-header {
+    -fx-background-color: transparent;
+    -fx-font-weight: bold;
+    -fx-border-width: 0;
+}
+
+/* Table cells */
+.categories-table .table-cell {
+    -fx-border-width: 0;
+    -fx-alignment: center;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 0 8px;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+}
+
+/* Alternating row colors */
+.categories-table .table-row-cell:even {
+    -fx-background-color: #2f2f33;
+}
+.categories-table .table-row-cell:odd {
+    -fx-background-color: #38373b;
+}
+
+/* Hover & selection */
+.categories-table .table-row-cell:hover {
+    -fx-background-color: #505057;
+}
+.categories-table .table-row-cell:selected {
+    -fx-background-color: #61626a;
+}
+
+/* Scroll bar cleanup */
+.categories-table .scroll-bar,
+.categories-table .scroll-bar:vertical,
+.categories-table .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+/* Targets the text inside the header */
+.categories-table .column-header .label {
+    -fx-text-fill: white;
+}
+
+/* This styles the track that the scrollbar moves in */
+.transactions-table .scroll-bar:vertical .track {
+    -fx-background-color: #38373b;
+}
+
+
+.transactions-table .scroll-bar:vertical .thumb {
+    -fx-background-color: #61626a;
+    -fx-background-radius: 8px;
+}
+.transactions-table .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #7a77d4;
+}
+
+
+/* This styles the up and down arrow buttons */
+.transactions-table .scroll-bar .increment-button,
+.transactions-table .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 5px;
+}
+.transactions-table .scroll-bar .increment-button:hover,
+.transactions-table .scroll-bar .decrement-button:hover {
+    -fx-background-color: #505057;
+}
+
+/* This makes the actual arrow shape visible */
+.transactions-table .scroll-bar .increment-arrow,
+.transactions-table .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 3px;
+    -fx-background-color: #e0e0e0;
+}

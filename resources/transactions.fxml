@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Pagination?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #35363d;" stylesheets="@otherStyles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.TransactionsController">
+   <children>
+      <fx:include source="BaseLayout.fxml" />
+      <AnchorPane layoutX="264.6" layoutY="62.0" prefHeight="410.0" prefWidth="750.0" style="-fx-background-color: #313033; -fx-background-radius: 20;" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="254.6" AnchorPane.rightAnchor="13.600000000000023" AnchorPane.topAnchor="52.0">
+         <children>
+            <TableView fx:id="allTransactionsTable" prefHeight="414.0" prefWidth="752.0" styleClass="transactions-table" stylesheets="@transactionsStyles.css" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="40.0">
+               <columns>
+                  <TableColumn fx:id="dateColumn" prefWidth="75.0" text="Date" />
+                  <TableColumn fx:id="amountColumn" prefWidth="94.39996337890625" text="Amount" />
+                  <TableColumn fx:id="descriptionColumn" prefWidth="235.2000732421875" text="Description" />
+                  <TableColumn prefWidth="75.0" text="Categories">
+                     <columns>
+                        <TableColumn fx:id="mainCategoryColumn" minWidth="0.0" prefWidth="144.00006103515625" text="Main Category" />
+                        <TableColumn fx:id="subCategoryColumn" minWidth="0.0" prefWidth="128.79998779296875" text="Sub Category" />
+                     </columns>
+                  </TableColumn>
+               </columns>
+               <columnResizePolicy>
+                  <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+               </columnResizePolicy>
+            </TableView>
+            <Label layoutX="14.0" layoutY="14.0" prefHeight="30.0" prefWidth="270.0" text="Transactions History" textFill="WHITE" AnchorPane.topAnchor="6.0">
+               <font>
+                  <Font name="Times New Roman Bold" size="23.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="yearSelector" layoutX="592.0" layoutY="9.0" prefWidth="150.0" promptText="Select Year" AnchorPane.bottomAnchor="376.0" AnchorPane.leftAnchor="592.0" AnchorPane.rightAnchor="9.599999999999994" AnchorPane.topAnchor="9.0" />
+            <ComboBox fx:id="monthSelector" layoutX="427.0" layoutY="9.0" prefWidth="150.0" promptText="Select Month" AnchorPane.leftAnchor="427.0" AnchorPane.topAnchor="9.0" />
+            <Pagination fx:id="pagination" layoutY="40.0" prefHeight="370.0" prefWidth="752.0" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

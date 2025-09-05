@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ChartsController">
+   <children>
+      <fx:include source="BaseLayout.fxml" />
+      <AnchorPane fx:id="chartsAnchorRoot" layoutX="255.0" layoutY="52.0" prefHeight="410.0" prefWidth="750.0" style="-fx-background-color: #313033; -fx-background-radius: 20;" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="254.6" AnchorPane.topAnchor="52.0">
+         <children>
+            <PieChart fx:id="budgetPieChart" layoutX="149.4" layoutY="2.4" prefHeight="404.0" prefWidth="500.0" stylesheets="@chartsStyles.css" AnchorPane.leftAnchor="149.4" AnchorPane.topAnchor="2.4" />
+            <Button fx:id="backToMainCategories" layoutX="14.0" layoutY="192.0" mnemonicParsing="false" onAction="#backToMainCategories" style="-fx-background-color: #313033;" text="Back To Main Categories" textFill="WHITE" AnchorPane.leftAnchor="14.0">
+               <graphic>
+                  <ImageView fitHeight="29.0" fitWidth="21.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@images/back.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button fx:id="lineGraphChartButton" layoutX="25.0" layoutY="362.0" mnemonicParsing="false" onAction="#goToLineGraphChart" style="-fx-background-color: #313033;" text="To Line Chart" textFill="WHITE" AnchorPane.leftAnchor="14.0">
+               <graphic>
+                  <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@images/down.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

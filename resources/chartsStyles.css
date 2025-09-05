@@ -1,0 +1,40 @@
+
+.chart-pie-label {
+    -fx-fill: #ffffff;
+    -fx-font-size: 14px;
+}
+
+/* Chart Title */
+.chart-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-background-color: transparent;
+}
+
+/* Chart Legend */
+.chart-legend {
+    -fx-background-color: #38373b;
+    -fx-border-color: transparent;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px;
+    -fx-opacity: 0.9;
+}
+
+/* Legend Item (text in legend) */
+.chart-legend-item {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 13px;
+    -fx-text-background-color: transparent;
+}
+
+.default-color0 { -fx-pie-color: #8A2BE2; }
+.default-color1 { -fx-pie-color: #FF69B4; }
+.default-color2 { -fx-pie-color: #32CD32; }
+.default-color3 { -fx-pie-color: #FFD700; }
+.default-color4 { -fx-pie-color: #1E90FF; }
+.default-color5 { -fx-pie-color: #FF4500; }
+.default-color6 { -fx-pie-color: #00CED1; }
+.default-color7 { -fx-pie-color: #DAA520; }
+.default-color8 { -fx-pie-color: #BA55D3; }
+.default-color9 { -fx-pie-color: #6B8E23; }

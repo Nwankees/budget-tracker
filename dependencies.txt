@@ -1,0 +1,4 @@
+Java JDK 23
+JavaFX 24
+MongoDB 7.0+
+Scene Builder (for FXML editing)

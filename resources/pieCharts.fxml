@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #35363d;" stylesheets="@otherStyles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.PieChartsController">
+   <children>
+      <fx:include source="BaseLayout.fxml" />
+      <AnchorPane fx:id="chartsAnchorRoot" layoutX="255.0" layoutY="52.0" prefHeight="410.0" prefWidth="750.0" style="-fx-background-color: #313033; -fx-background-radius: 20;" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="254.6" AnchorPane.topAnchor="52.0">
+         <children>
+            <PieChart fx:id="budgetPieChart" layoutX="149.4" layoutY="2.4" prefHeight="404.0" prefWidth="500.0" stylesheets="@chartsStyles.css" AnchorPane.leftAnchor="149.4" AnchorPane.topAnchor="2.4" />
+            <Button fx:id="backToMainCategories" layoutX="-4.0" layoutY="192.0" mnemonicParsing="false" onAction="#backToMainCategories" style="-fx-background-color: #313033;" text="Back To Main Categories" textFill="WHITE" visible="false">
+               <graphic>
+                  <ImageView fitHeight="29.0" fitWidth="21.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@images/back.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <ComboBox fx:id="monthSelector" layoutX="7.0" layoutY="52.0" prefWidth="150.0" promptText="Select Month" />
+            <ComboBox fx:id="yearSelector" layoutX="7.0" layoutY="97.0" prefWidth="150.0" promptText="Select Year" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

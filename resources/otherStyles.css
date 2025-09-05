@@ -1,0 +1,178 @@
+.root {
+    -fx-font-family: "Inter", sans-serif;
+}
+
+
+.label {
+    -fx-text-fill: white;
+}
+
+/* --- TextField Styling -*/
+.text-field {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+    -fx-border-width: 1px;
+}
+.text-field:focused {
+    -fx-border-color: #5e5bc0;
+    -fx-background-color: #454545;
+    -fx-effect: dropshadow(gaussian, rgba(94, 91, 192, 0.4), 10, 0, 0, 0);
+}
+
+
+.combo-box .label {
+    -fx-text-fill: white;
+    -fx-padding: 8px 12px;
+}
+.combo-box .combo-box-popup .list-view .list-cell {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: white;
+    -fx-padding: 8px 12px;
+}
+
+/* --- TextField Styling --- */
+.text-field {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #e0e0e0;
+    -fx-prompt-text-fill: #888888;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+    -fx-border-width: 1px;
+}
+
+.text-field:focused {
+    -fx-border-color: #5e5bc0;
+    -fx-background-color: #454545;
+    -fx-effect: dropshadow(gaussian, rgba(94, 91, 192, 0.4), 10, 0, 0, 0);
+}
+
+/* --- ComboBox Styling --- */
+.combo-box {
+    -fx-background-color: #3a3a3a;
+    -fx-border-color: #555555;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-font-size: 14px;
+    -fx-border-width: 1px;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: #5e5bc0;
+    -fx-background-radius: 0 6px 6px 0;
+    -fx-padding: 0 10px;
+}
+
+.combo-box .arrow-button:hover {
+    -fx-background-color: #7a77d4;
+}
+
+.combo-box .arrow-button .arrow {
+    -fx-background-color: #e0e0e0;
+}
+
+.combo-box .label {
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 8px 12px;
+}
+
+.combo-box:focused {
+    -fx-border-color: #5e5bc0;
+    -fx-effect: dropshadow(gaussian, rgba(94, 91, 192, 0.4), 10, 0, 0, 0);
+}
+
+/* Styling for the drop-down list (popup) */
+.combo-box .combo-box-popup .list-view {
+    -fx-background-color: #3a3a3a;
+    -fx-border-color: #5e5bc0;
+    -fx-border-width: 1px;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 10, 0, 0, 0);
+}
+
+.combo-box .combo-box-popup .list-view .list-cell {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #e0e0e0;
+    -fx-padding: 8px 12px;
+}
+
+.combo-box .combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: #5e5bc0;
+    -fx-text-fill: white;
+}
+
+.combo-box .combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #4a47a3;
+    -fx-text-fill: white;
+}
+
+.combo-box .combo-box-popup .list-view .scroll-bar:vertical .track-background,
+.combo-box .combo-box-popup .list-view .scroll-bar:horizontal .track-background {
+    -fx-background-color: #3a3a3a;
+    -fx-background-insets: 0;
+}
+
+.combo-box .combo-box-popup .list-view .scroll-bar .thumb {
+    -fx-background-color: #5e5bc0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5px;
+}
+
+.combo-box .combo-box-popup .list-view .scroll-bar .increment-button,
+.combo-box .combo-box-popup .list-view .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.combo-box .combo-box-popup .list-view .scroll-bar .increment-arrow,
+.combo-box .combo-box-popup .list-view .scroll-bar .decrement-arrow {
+    -fx-background-color: #e0e0e0;
+}
+
+/* --- ChoiceBox Styling --- */
+.choice-box {
+    -fx-background-color: #3a3a3a;
+    -fx-mark-color: #e0e0e0; /* Color of the arrow */
+    -fx-border-color: #555555;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+/* Style for the text of the selected item */
+.choice-box .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 12px;
+}
+
+.choice-box:focused {
+    -fx-border-color: #5e5bc0;
+    -fx-effect: dropshadow(gaussian, rgba(94, 91, 192, 0.4), 10, 0, 0, 0);
+}
+
+/* Style for the popup menu */
+.choice-box .context-menu {
+    -fx-background-color: #3a3a3a;
+}
+
+/* Style for the items in the menu */
+.choice-box .menu-item .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.choice-box .menu-item:focused .label {
+    -fx-text-fill: white;
+}
+
+.choice-box .menu-item:focused {
+    -fx-background-color: #5e5bc0;
+}

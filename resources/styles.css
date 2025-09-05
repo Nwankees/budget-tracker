@@ -1,0 +1,111 @@
+.rectangles {
+    -fx-background-radius: 15;
+}
+
+
+.NavBars {
+    -fx-background-color: #313033;
+}
+
+.NavBarImages {
+    -fx-fit-to-height: 16;
+    -fx-fit-to-width: 52;
+}
+
+
+/* Hide the header */
+.table-view .column-header-background {
+    visibility: hidden;
+    -fx-max-height: 0;
+    -fx-pref-height: 0;
+    -fx-min-height: 0;
+}
+
+/* Remove all cell borders */
+.table-view .table-cell {
+    -fx-border-width: 0;
+    -fx-padding: 0 8px
+}
+
+/*Increase row height */
+.table-view {
+    -fx-fixed-cell-size: 40px;
+    -fx-background-radius: 20;
+
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* 4) Alternate colors */
+.table-view .table-row-cell:even {
+    -fx-background-color: #2f2f33;
+}
+.table-view .table-row-cell:odd {
+    -fx-background-color: #38373b;
+}
+
+/* 5) Hover and selection */
+.table-view .table-row-cell:hover {
+    -fx-background-color: #505057;
+}
+.table-view .table-row-cell:selected {
+    -fx-background-color: #61626a;
+    -fx-text-fill: white;
+}
+
+.table-view .table-cell {
+    -fx-alignment: center;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 0 8px;
+}
+
+
+/* Round the top corners of the 1st row */
+.table-view .table-row-cell:first-row {
+    -fx-background-radius: 20 20 0 0;
+}
+
+/* Round the bottom corners of the last row */
+.table-view .table-row-cell:last-row {
+    -fx-background-radius: 0 0 20 20;
+}
+
+/* Round aall corners if there's only one row in the table */
+.table-view .table-row-cell:first-row:last-row {
+    -fx-background-radius: 20;
+}
+
+/* Custom Scrollbar Styling */
+
+/* Make the background of the scrollbar track transparent */
+.table-view .scroll-bar .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Style the scrollbar thumb */
+.table-view .scroll-bar .thumb {
+    -fx-background-color: #505057;
+    -fx-background-radius: 8px;
+}
+
+/* Hide the increment/decrement arrows */
+.table-view .scroll-bar .increment-button,
+.table-view .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 5px;
+}
+
+/*  Tooltip Styling  */
+.tooltip {
+    -fx-background-color: #2A2A2E;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+    -fx-opacity: 0.9;
+}
+

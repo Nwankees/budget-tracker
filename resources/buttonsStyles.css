@@ -1,0 +1,13 @@
+.CustomButtons {
+    -fx-background-color: #5e5bc0;
+    -fx-text-fill: white;
+    -fx-font-family: "Verdana";
+}
+
+.PanelButtons {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-family: "Verdana";
+
+}
